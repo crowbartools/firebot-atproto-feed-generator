@@ -24,5 +24,6 @@ export default {
     'pantsonfirebot',
     'hellfirebot',
     'transformer',
+    'firebotsuppression',
   ],
 };
