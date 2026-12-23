@@ -25,5 +25,6 @@ export default {
     'hellfirebot',
     'transformer',
     'firebotsuppression',
+    'firecode.io',
   ],
 };
